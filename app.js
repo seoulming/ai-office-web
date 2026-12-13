@@ -148,8 +148,8 @@
   function showSetup(missing) {
     var box = $("setup-notice");
     box.hidden = false;
-    var title = box.querySelector(".setup-title");
-    if (title) title.textContent = "⚙️ 설정이 " + missing.length + "개 남았어요: " + missing.join(", ");
+    var line = $("setup-missing");
+    if (line) line.textContent = "아직 비어 있는 값: " + missing.join(", ");
     $("gsi-button").hidden = true;
   }
 
