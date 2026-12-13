@@ -18,6 +18,6 @@
  * 값을 바꾼 뒤 GitHub 에 push 하면 GitHub Pages 가 1분 안에 새 파일로 갱신합니다.
  * ──────────────────────────────────────────────────────────────── */
 window.AI_OFFICE_CONFIG = {
-  GOOGLE_CLIENT_ID: "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
-  RELAY_URL: "https://YOUR-RELAY-SERVICE.onrender.com",
+  GOOGLE_CLIENT_ID: "690596392234-q9hvd72kcidias0or28j7ce7qumpq06h.apps.googleusercontent.com",
+  RELAY_URL: "https://ai-office-relay-5b7t.onrender.com",
 };
