@@ -60,7 +60,7 @@
 
   /* ── 설정 확인 ───────────────────────────────────────── */
   function looksLikePlaceholder(value) {
-    return !value || /YOUR[-_]|EXAMPLE|CHANGE[-_]?ME|onrender\.com\/?$/i.test(value.trim());
+    return !value || /YOUR[-_]|EXAMPLE|CHANGE[-_]?ME|^https:\/\/ai-office-relay\.onrender\.com\/?$/i.test(value.trim());
   }
 
   function missingConfig() {
